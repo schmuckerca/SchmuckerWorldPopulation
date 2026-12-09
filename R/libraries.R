@@ -1,0 +1,12 @@
+library(tidyverse)
+library(rvest)
+library(dplyr)
+library(ggplot2)
+library(readr)
+library(scales)
+library(ggrepel)
+library(forcats)
+library(readxl)
+library(ggthemes)
+library(cowplot)
+

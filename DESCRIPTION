@@ -1,0 +1,18 @@
+Package: SchmuckerWorldPopulation
+Title: Package with World Population and World Cup data and a function to create Population 
+	Graphs for Countries
+Version: 0.0.0.9000
+Authors@R: 
+    person("Claire", "Schmucker", email = "cs3968@nau.edu",
+           role = c("aut", "cre"))
+Description: Provides a function to create line graphs showing
+    population changes over time for a selected country using
+    WorldPopulation data from 1950 to 2020.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    dplyr,
+    ggplot2,
+    magrittr
+Config/roxygen2/version: 8.1.1

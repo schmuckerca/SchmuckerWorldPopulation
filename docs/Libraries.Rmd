@@ -1,0 +1,25 @@
+---
+title: "Libraries For WorldPopulation"
+author: "Claire Schmucker"
+date: "2026-12-08"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(tidyverse)
+library(rvest)
+library(dplyr)
+library(ggplot2)
+library(readr)
+library(scales)
+library(ggrepel) 
+library(forcats)
+library(readxl)
+library(ggthemes)
+library(cowplot)
+```
+
